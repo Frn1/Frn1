@@ -1,4 +1,9 @@
-## Hi there 👋
+
+## Hello! :3
+
+I'm Fran! (Also known as: waso Kopu and Frn1.)
+
+I'm currently a studying to be a Software Engineer, and like to work on silly projects on my free time.
 
 <!--
 **Frn1/Frn1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
